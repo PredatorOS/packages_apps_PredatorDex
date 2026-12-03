@@ -1,9 +1,9 @@
 /*
- * Copyright (C) 2026 The PenguinOS Project
+ * Copyright (C) 2026 The PredatorOS Project
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.penguin.dex
+package com.predator.dex
 
 import android.app.Activity
 import android.graphics.Color
@@ -41,7 +41,7 @@ class TouchpadActivity : Activity() {
             getSystemService(InputManager::class.java)
                 .createVirtualMouse(
                     VirtualMouseConfig.Builder()
-                        .setInputDeviceName("PenguinOS DeX touchpad")
+                        .setInputDeviceName("PredatorOS DeX touchpad")
                         .setVendorId(VENDOR)
                         .setProductId(PRODUCT)
                         .setAssociatedDisplayId(display.displayId)
@@ -125,7 +125,7 @@ class TouchpadActivity : Activity() {
     }
 
     private companion object {
-        // Google's vendor id, with a product id of PenguinOS's own.
+        // Google's vendor id, with a product id of PredatorOS's own.
         const val VENDOR = 0x18d1
         const val PRODUCT = 0x5044
     }

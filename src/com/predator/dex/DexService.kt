@@ -1,9 +1,9 @@
 /*
- * Copyright (C) 2026 The PenguinOS Project
+ * Copyright (C) 2026 The PredatorOS Project
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.penguin.dex
+package com.predator.dex
 
 import android.app.ActivityOptions
 import android.app.Notification
@@ -87,7 +87,7 @@ class DexService : Service() {
     private fun update() {
         // The window manager settles a new screen's desktop a moment after it is added.
         handler.postDelayed({
-            // Penguin Laboratory can turn the touchpad off.
+            // PredatorWings can turn the touchpad off.
             val wanted = Settings.Secure.getInt(contentResolver, TOUCHPAD, 1) != 0
             if (!wanted || dexDisplays(this).isEmpty()) {
                 notifications.cancel(NOTIFICATION)
@@ -120,7 +120,7 @@ class DexService : Service() {
 
     companion object {
         /** SystemUI's request, from a DeX screen's status bar, for its Control Centre. */
-        const val ACTION_CONTROL_CENTRE = "com.penguin.dex.action.CONTROL_CENTRE"
+        const val ACTION_CONTROL_CENTRE = "com.predator.dex.action.CONTROL_CENTRE"
         const val EXTRA_DISPLAY = "display"
         private const val TOUCHPAD = "penguin_dex_touchpad"
         private const val CHANNEL = "dex"

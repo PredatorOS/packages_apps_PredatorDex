@@ -1,10 +1,10 @@
 //
-// Copyright (C) 2026 The PenguinOS Project
+// Copyright (C) 2026 The PredatorOS Project
 // SPDX-License-Identifier: Apache-2.0
 //
 
 android_app {
-    name: "PenguinDex",
+    name: "PredatorDex",
     srcs: ["src/**/*.kt"],
     resource_dirs: ["res"],
     platform_apis: true,
@@ -20,7 +20,7 @@ android_app {
 // DeX's look for the launcher on a connected screen: its dock and Launchpad. Launcher3 calls
 // into it from a few hooks.
 android_library {
-    name: "PenguinDexLauncher",
+    name: "PredatorDexLauncher",
     srcs: ["launcher/src/**/*.kt"],
     resource_dirs: ["launcher/res"],
     manifest: "launcher/AndroidManifest.xml",

@@ -1,9 +1,9 @@
 /*
- * Copyright (C) 2026 The PenguinOS Project
+ * Copyright (C) 2026 The PredatorOS Project
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.penguin.dex.launcher
+package com.predator.dex.launcher
 
 import android.animation.ValueAnimator
 import android.content.Context
@@ -64,7 +64,7 @@ class Launchpad(context: Context) : FrameLayout(context) {
         addView(content, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
 
         search.apply {
-            hint = context.getString(R.string.penguin_dex_launchpad_search)
+            hint = context.getString(R.string.predator_dex_launchpad_search)
             setTextColor(Color.WHITE)
             setHintTextColor(0x99FFFFFF.toInt())
             textSize = 14f

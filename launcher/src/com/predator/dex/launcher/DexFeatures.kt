@@ -1,14 +1,14 @@
 /*
- * Copyright (C) 2026 The PenguinOS Project
+ * Copyright (C) 2026 The PredatorOS Project
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.penguin.dex.launcher
+package com.predator.dex.launcher
 
 import android.content.Context
 import android.provider.Settings
 
-/** The DeX features Penguin Laboratory turns on and off, as the launcher's hooks ask for them. */
+/** The DeX features PredatorWings turns on and off, as the launcher's hooks ask for them. */
 object DexFeatures {
     @JvmStatic fun dock(context: Context) = on(context, "penguin_dex_dock")
 

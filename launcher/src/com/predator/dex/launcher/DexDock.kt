@@ -1,9 +1,9 @@
 /*
- * Copyright (C) 2026 The PenguinOS Project
+ * Copyright (C) 2026 The PredatorOS Project
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package com.penguin.dex.launcher
+package com.predator.dex.launcher
 
 import android.graphics.Canvas
 import android.graphics.Color
